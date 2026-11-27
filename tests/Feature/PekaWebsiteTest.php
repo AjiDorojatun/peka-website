@@ -38,7 +38,11 @@ class PekaWebsiteTest extends TestCase
             ->assertSee('PEKA Market')
             ->assertSee('PEKA Edukasi')
             ->assertSee('PEKA Connect')
-            ->assertSee('Dari Aspirasi, Menjadi Aksi.');
+            ->assertSee('Dari Aspirasi, Menjadi Aksi.')
+            ->assertSee('+62 823-2229-7840')
+            ->assertSee('Achmad Mumtaz')
+            ->assertSee('Surabaya, Indonesia')
+            ->assertDontSee('halo@peka.or.id');
     }
 
     public function test_public_can_browse_news_directory_and_ruang_peka(): void

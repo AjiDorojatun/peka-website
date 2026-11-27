@@ -101,9 +101,13 @@
                 <div>
                     <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-4">Kontak &amp; Pengelola</h3>
                     <ul class="space-y-2.5 text-sm text-slate-300">
-                        <li>Email: halo@peka.or.id</li>
-                        <li>WhatsApp: +62 811-2026-7352</li>
-                        <li>Jakarta Selatan, Indonesia</li>
+                        <li>
+                            <a href="https://wa.me/6282322297840" target="_blank" rel="noopener" class="hover:text-white transition">
+                                <span class="block font-semibold text-white">WhatsApp: +62 823-2229-7840</span>
+                                <span class="block text-xs text-slate-400">Achmad Mumtaz</span>
+                            </a>
+                        </li>
+                        <li>Surabaya, Indonesia</li>
                         <li class="pt-2">
                             <a href="{{ route('admin.login') }}" class="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-600 transition">
                                 Masuk Panel Admin →

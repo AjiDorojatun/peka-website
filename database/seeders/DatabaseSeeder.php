@@ -40,9 +40,8 @@ class DatabaseSeeder extends Seeder
                 'items' => [
                     ['label' => 'Nama Resmi', 'value' => 'PEKA (Partai Ekonomi Kerakyatan)'],
                     ['label' => 'Slogan Utama', 'value' => 'Rakyat Berdaya, Ekonomi Berjaya.'],
-                    ['label' => 'Email Resmi', 'value' => 'halo@peka.or.id'],
-                    ['label' => 'WhatsApp Center', 'value' => '+62 811-2026-7352'],
-                    ['label' => 'Sekretariat', 'value' => 'Jl. Ekonomi Kerakyatan No. 45, Jakarta Selatan'],
+                    ['label' => 'WhatsApp Center', 'value' => '+62 823-2229-7840 (Achmad Mumtaz)'],
+                    ['label' => 'Lokasi', 'value' => 'Surabaya, Indonesia'],
                 ],
                 'sort_order' => 1,
             ],
