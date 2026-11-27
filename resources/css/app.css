@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-display: 'Space Grotesk', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-peka-navy: #071330;
+    --color-peka-blue: #1D63ED;
+    --color-peka-sky: #38BDF8;
+    --color-peka-yellow: #FACC15;
+    --color-peka-lime: #DDF730;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        color: #0F172A;
+        background-color: #F8FAFC;
+    }
+
+    h1, h2, h3, .font-display {
+        font-family: var(--font-display);
+    }
+}
+
+.peka-grid-bg {
+    background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+    background-size: 36px 36px;
+}
+
+.peka-gradient-text {
+    background: linear-gradient(95deg, #38BDF8 0%, #DDF730 55%, #FACC15 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
